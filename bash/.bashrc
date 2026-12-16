@@ -79,6 +79,12 @@ else
 fi
 unset color_prompt force_color_prompt
 
+# Tag shells running as "robot" (my dev VMs) so they're easy to tell apart.
+# Also used by the git prompt theme in ~/.git-prompt-colors.sh.
+PROMPT_TAG=
+[[ $USER == robot ]] && PROMPT_TAG='[R] '
+PS1="${PROMPT_TAG}${PS1}"
+
 # If this is an xterm set the title to user@host:dir
 case "$TERM" in
 xterm*|rxvt*)
