@@ -13,3 +13,4 @@ alias b="docker-compose build"
 alias kubectl="minikube kubectl --"
 alias reset="tput reset"
 alias "..."="xdg-open ."
+alias tmux-claude='tmux new-session -A -s claude'
